@@ -1,2 +1,0 @@
-** Welcome to CapSphere
-[[http://localhost:8000/]]
