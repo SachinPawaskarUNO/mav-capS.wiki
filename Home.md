@@ -49,6 +49,10 @@ CapSphere enables SMEs to raise capital efficiently at lower rates while offerin
 |Geographic Footprint                   |Domestic              |                          Domestic, <i><b>Foreign</b></i>|
 
 ## Market Development Agenda
+<p align="center">
+<img src="https://github.com/SachinPawaskarUNO/mav-capS/blob/MyWorkInProgress/public/images/documentation/market%20development%20agenda1.PNG" alt="MDA" height="" width="">
+</p>
+
 
 
 
