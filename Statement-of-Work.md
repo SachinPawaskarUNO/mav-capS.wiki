@@ -30,8 +30,26 @@
 11. Agreement
 
 ## Cover Page
-<p align="center"><h1>Statement of Work</h1></p>
-<p style="font-size:113px;">I am big</p>
+<p align="center">
+<img src="https://github.com/SachinPawaskarUNO/mav-capS/blob/MyWorkInProgress/public/images/documentation/client_vendor.PNG">
+</p>
+
+<p align="center">PREPARED FOR:<br>
+CAPSPHERE SERVICES
+SPRING 2017 CAPSTONE SECTION- 4
+JANUARY 28 2017<br>
+_________________________________________________</p>
+
+## Overview
+### Introduction
+### Order of Precedence
+### Project Scope
+### Contract Type
+
+
+
+
+
 
 
 
