@@ -32,19 +32,23 @@ CapSphere enables SMEs to raise capital efficiently at lower rates while offerin
 
 ## Target Market
 ### *Issuer*
-|      Participant Characteristics         | Short Term           | Mid to Long Term  |
-| ------------- | ------------- | ----- |
-| Industry| Services (Automotive, Healthcare – clinics, dental), Manufacturing, Construction | Subject to optimization |
-| Credit Pricing Envelope     | 7 – 12%      |  6 – 16% (subject to optimization) |
-| Note Size | MYR 50k – 100k     |   MYR 100k – 200k (subject to optimization) |
-|Note Tenor|3 – 6 months|6 – 12 months (subject to optimization)|
-|Use of Proceeds|Working Capital, CAPEX, Refinancing|Working Capital, CAPEX, Refinancing, Factoring (Subject to change|
+|   Participant Characteristics         | Short Term           | Mid to Long Term (Changes in <i><b>bold-italic</b></i>) |
+| ------------------------------------- | -------------------- | ------------------------------------------------------- |
+| Industry | Services (Automotive, Healthcare – clinics, dental), Manufacturing, Construction |  Subject to optimization |
+|       Credit Pricing Envelope         |         7 – 12%      |         <i><b>6 – 16%</b></i> (subject to optimization) |
+| Note Size                             |   MYR 50k – 100k     | <i><b>MYR 100k – 200k</b></i> (subject to optimization) |
+|Note Tenor                             |        3 – 6 months  |     <i><b>6 – 12 months</b></i>(subject to optimization)|
+|Use of Proceeds|    Working Capital, CAPEX, Refinancing   |Working Capital, CAPEX, Refinancing,<i><b> Factoring</b></i> |
 
 ### *Investor*
-|      Participant Characteristics         | Short Term           | Mid to Long Term  |
-| ------------- | ------------- | ----- |
-|Composition|- 70% Institutional 
-- 30% Retail|
+|   Participant Characteristics         | Short Term           | Mid to Long Term (Changes in <i><b>bold-italic</b></i>) |
+| ------------------------------------- | -------------------- | ------------------------------------------------------- |
+|Composition             | - 70% Institutional <br>- 30% Retail|      <i><b>- 50% Institutional <br>- 50% Retail </b></i>|
+|Entity Types|Private Wealth Clients, Family Offices, Financial Planning Groups, Corporate Partners|As per short term <i>   <b>+ retail investors, other P2P operators</b></i>|
+|Geographic Footprint                   |Domestic              |                          Domestic, <i><b>Foreign</b></i>|
+
+
+
 
 
 
