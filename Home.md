@@ -30,7 +30,7 @@ CapSphere enables SMEs to raise capital efficiently at lower rates while offerin
 
 ## Service Overview and Revenue Model
 <p align="center">
-<img src="https://github.com/SachinPawaskarUNO/mav-capS/blob/MyWorkInProgress/public/images/documentation/service%20overview%20model.PNG" alt="CapSphere Service Overview" height="" width="">
+<img src="https://github.com/SachinPawaskarUNO/mav-capS/blob/MyWorkInProgress/public/images/documentation/Service%20Revenue%20model.PNG" alt="CapSphere Service Overview" height="" width="">
 </p>
 
 ## Target Market
