@@ -6,7 +6,7 @@
 2. [[CapSphere Platform Illustration|https://github.com/SachinPawaskarUNO/mav-capS/wiki#capsphere-platform-illustration]]
 3. [[Market Benefits|https://github.com/SachinPawaskarUNO/mav-capS/wiki#market-benefits]]
 4. [[Service Overview and Revenue Model|https://github.com/SachinPawaskarUNO/mav-capS/wiki#service-overview-and-revenue-model]]
-5. [[CapSphere's Targer Market|https://github.com/SachinPawaskarUNO/mav-capS/wiki#target-market]]
+5. [[CapSphere's Target Market|https://github.com/SachinPawaskarUNO/mav-capS/wiki#target-market]]
 
 ## What is CapSphere Services?
 CapSphere Services is a Malaysian-based peer-to-peer (P2P) platform, connecting small and medium-sized enterprises (SMEs) to private investors. A home-grown P2P operator with global accelerators and market development agenda, its core business activities include: 
@@ -31,9 +31,23 @@ CapSphere enables SMEs to raise capital efficiently at lower rates while offerin
 ![](https://github.com/SachinPawaskarUNO/mav-capS/blob/MyWorkInProgress/public/images/documentation/service%20overview%20model.PNG)
 
 ## Target Market
-<table><tr><td>Participants</td><td>Short Term</td></tr></table>
+### *Issuer*
+|      Participant Characteristics         | Short Term           | Mid to Long Term  |
+| ------------- | ------------- | ----- |
+| Industry| Services (Automotive, Healthcare – clinics, dental), Manufacturing, Construction | Subject to optimization |
+| Credit Pricing Envelope     | 7 – 12%      |  6 – 16% (subject to optimization) |
+| Note Size | MYR 50k – 100k     |   MYR 100k – 200k (subject to optimization) |
+|Note Tenor|3 – 6 months|6 – 12 months (subject to optimization)|
+|Use of Proceeds|Working Capital, CAPEX, Refinancing|Working Capital, CAPEX, Refinancing, Factoring (Subject to change|
 
-Markdown | Less | Pretty
+### *Investor*
+|      Participant Characteristics         | Short Term           | Mid to Long Term  |
+| ------------- | ------------- | ----- |
+|Composition|- 70% Institutional 
+- 30% Retail|
+
+
+
 
 
 
