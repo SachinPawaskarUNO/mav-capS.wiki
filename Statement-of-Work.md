@@ -71,7 +71,28 @@ Ability to be redirected to user specific homepage upon successful login
 8. **APPLICATION HOMEPAGE**<br>
 Homepage should display the initial landing page for the application and display the dashboard required for navigation 
 9. **NEWSLETTER SIGN UP**<br>
-User will be able to submit the required signup form in the _‘About Us’_ page
+User will be able to submit the required signup form in the _‘About Us’_ page<br><br>
+_NICE TO HAVE'S:_
+- Graphical representation of any form of data<br><br>
+
+<i>II. <u>USER ROLE BASED SCOPE OF THE PROJECT:</u></i><br>
+<u><i>INVESTOR</i></u><br>
+1. **REGISTRATION**<br>
+Ability to register by filling the required details in the registration form<br>
+2. **INVESTOR APPLICATION**<br>
+Ability to apply and be approved for an investor status by providing required details<br>
+<dl>
+<dt>vandhana</dt>
+<dd>mothinath</dd>
+</dl>
+
+
+
+ 
+
+
+
+
 
 
 
