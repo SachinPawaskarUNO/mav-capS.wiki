@@ -7,7 +7,7 @@
 3. [[Market Benefits|https://github.com/SachinPawaskarUNO/mav-capS/wiki#market-benefits]]
 4. [[Service Overview and Revenue Model|https://github.com/SachinPawaskarUNO/mav-capS/wiki#service-overview-and-revenue-model]]
 5. [[CapSphere's Target Market|https://github.com/SachinPawaskarUNO/mav-capS/wiki#target-market]]
-6. [[Market Development Agenda|]]
+6. [[Market Development Agenda|https://github.com/SachinPawaskarUNO/mav-capS/wiki#market-development-agenda]]
 
 ## What is CapSphere Services?
 CapSphere Services is a Malaysian-based peer-to-peer (P2P) platform, connecting small and medium-sized enterprises (SMEs) to private investors. A home-grown P2P operator with global accelerators and market development agenda, its core business activities include: 
