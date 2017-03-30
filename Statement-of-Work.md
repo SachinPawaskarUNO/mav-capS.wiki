@@ -13,6 +13,26 @@
    2. Key Personnel	
    3. Progress Meetings	
    4. Responsibility and Accountability Matrix	
+5. Client Responsibilities
+6. Facilities
+   1. Development/Source Environment	
+   2. Testing/Production Environment	
+7. Warranty and Maintenance
+8. Configuration Management
+9. Quality Management
+   1. Quality Procedures	
+   2. Completion and Acceptance Criteria	
+   3. Functionality Compliance	
+   4. Testing	
+   5. Final Acceptance Test (FAT)	
+   6. Error Processing During Acceptance Test	
+10. Approvals
+11. Agreement
+
+## Cover Page
+
+
+
  
 
 
