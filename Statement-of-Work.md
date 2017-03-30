@@ -38,12 +38,43 @@
 CAPSPHERE SERVICES
 SPRING 2017 CAPSTONE SECTION- 4
 JANUARY 28 2017<br>
-_________________________________________________</p>
+</p>
 
 ## Overview
 ### Introduction
+This Statement of Work (SOW) outlines the tasks and responsibilities required for the Spring 2017 Capstone Section IV, a team of ten (herein referred to as "Sepuluh Solutions") to provide a scalable and efficient web based micro-financing platform with a long-term automation potential to CapSphere Services (herein after referred to as "Client"). This web application will be built and worked upon by Sepuluh Solutions under the supervision of the course instructor, Dr. Sachin Pawaskar and project consultant, Mr. Joseph Forsythe. Sepuluh Solutions shall perform in accordance with this SOW, which shall be effective from January 12th, 2017 until May 4th, 2017. 
+
 ### Order of Precedence
+Any ambiguity or inconsistency between or among the terms of this SOW and the Agreement shall be resolved by giving priority and precedence in the following order:
+1. Statement of Work (SOW)
+2. Agreement 
+
 ### Project Scope
+The primary objective of this SOW is for Sepuluh Solutions to provide a working web based application that focuses on peer-to-peer business solutions. This application will allow small and medium sized enterprises (SME) to register and apply for loans on the CapSphere web portal. It will also permit potential private investors to register and finance the SME’s they choose to invest in. This micro financing system would primarily consist of four different user roles. These user roles are investor, business owner, manager and administrator.
+
+The perspective of this project scope is categorized and explained as follows:<br><br>
+<i>I. <u>GENERAL SCOPE OF THE PROJECT:</u></i><br>
+1. **AUTHENTICATION:**
+   1. Registration
+   2. Sign In
+   3. Password recovery 
+2. **INPUT FIELD VALIDATION**
+3. **DATA VALIDATION**
+4. **UPLOAD AND DOWNLOAD DOCUMENTS**
+5. **USER PROFILE MANAGEMENT**
+   1. Ability to change email address
+   2. Ability to change password
+6. **E-MAIL NOTIFICATION AND VERIFICATION**<br>
+Ability to verify account creation through notification of e-mail
+7. **USER SPECIFIC HOMEPAGE**<br>
+Ability to be redirected to user specific homepage upon successful login
+8. **APPLICATION HOMEPAGE**<br>
+Homepage should display the initial landing page for the application and display the dashboard required for navigation 
+9. **NEWSLETTER SIGN UP**<br>
+User will be able to submit the required signup form in the _‘About Us’_ page
+
+
+
 ### Contract Type
 
 
