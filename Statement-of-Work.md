@@ -84,17 +84,15 @@ _NICE TO HAVE'S:_
 Ability to register by filling the required details in the registration form<br>
 2. **INVESTOR APPLICATION**<br>
 Ability to apply and be approved for an investor status by providing required details<br>
-
-
-
-
- 
-
-
-
-
-
-
+3. **ADD FUNDS**<br>
+Investor will have the ability to add funds to his/her account<br>
+4. **BROWSE LOANS**<br>
+   1. Investor will be able to view all the accessible loans and available details of those loans<br>
+   2. Investor will be able to select a specific loan of interest<br>
+5. **WITHDRAW FUNDS**<br>
+Investor will have the ability to withdraw funds from his/her account by providing required bank details<br>
+6. **MY LOANS**<br>
+Investor will have the ability to view his/her funded loans<br>
 
 ### Contract Type
 
