@@ -76,15 +76,15 @@ _NICE TO HAVE'S:_
 - Graphical representation of any form of data<br><br>
 
 <i>II. <u>USER ROLE BASED SCOPE OF THE PROJECT:</u></i><br>
-<u><i>INVESTOR</i></u><br>
+<dl>
+<dd><u><i>INVESTOR</i></u><br></dd>
+</dl>
+
 1. **REGISTRATION**<br>
 Ability to register by filling the required details in the registration form<br>
 2. **INVESTOR APPLICATION**<br>
 Ability to apply and be approved for an investor status by providing required details<br>
-<dl>
-<dt>vandhana</dt>
-<dd>mothinath</dd>
-</dl>
+
 
 
 
