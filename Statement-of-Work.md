@@ -164,17 +164,10 @@ The Admin will be responsible to create, read, update and delete managers<br><br
 4. **Third party integration**<br>
 5. **Unsubscribing Newsletter**<br><br>
 
-Anything not addressed in this SOW and the points discussed in the section ‘Out of scope’ are out-of-scope and not included in these services.  Either party may submit a Change Request to the other party in accordance with the Agreement. 
-
-
-
-
-
-
-
-
+Anything not addressed in this SOW and the points discussed in the section ‘Out of scope’ are out-of-scope and not included in these services.  Either party may submit a Change Request to the other party in accordance with the Agreement.<br><br>
 
 ### Contract Type
+All work and deliverables for the project is pro-bono and therefore no payment is instantiated.<br><br>
 
 
 
