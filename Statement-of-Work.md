@@ -188,11 +188,11 @@ The following are the acronyms used consistently throughout the entire term of t
 
 |   Sprint Number         | Date          | Notes |
 | ------------------------------------- | -------------------- | ------------------------------------------------------- |
-| <b>Sprint 0</b> | January 12 2017- February 02 2017|  <i><u>Project Prep:</u></i><br>1. Scope and user stories<br>2. SOW<br>3. Setup Dev Environment<br>4. Setup Test Environment<br>5. Determine technologies to be used<br><br> |
-| <b>Sprint 1</b>| February 02 2017- February 16 2017 |<i><u>Feature(s):</u></i><br>1. Authentication<br>2. Application Homepage<br>3. Newsletter Sign Up<br>4. Admin User<br>5. Email Verification<br>6. Input Validation<br>7. Data Validation<br><br><i>Create/Modify mockups for Sprint 2<br>Demo with client- 02/16/2017<br><br>|
-|<b>Sprint 2</b>|February 16 2017- March 02 2017|<i><u>Feature(s):</u></i><br>1. Investor Registration<br>2. Investor Application<br>3. Business Owner Registration<br>4. Business Owner Application<br>5. Upload Feature<br><br><i>Create/Modify mockups for Sprint 3<br>Demo with client 03/16/2017<br><br> |
-|<b>Sprint 3</b>|||
-
+| <b>Sprint 0</b> | January 12 2017- February 02 2017|  <i><u>Project Prep:</u></i><br><br>1. Scope and user stories<br>2. SOW<br>3. Setup Dev Environment<br>4. Setup Test Environment<br>5. Determine technologies to be used<br><br> |
+| <b>Sprint 1</b>| February 02 2017- February 16 2017 |<i><u>Feature(s):</u></i><br><br>1. Authentication<br>2. Application Homepage<br>3. Newsletter Sign Up<br>4. Admin User<br>5. Email Verification<br>6. Input Validation<br>7. Data Validation<br><br><i>Create/Modify mockups for Sprint 2<br>Demo with client- 02/16/2017<br><br>|
+|<b>Sprint 2</b>|February 16 2017- March 02 2017|<i><u>Feature(s):</u></i><br><br>1. Investor Registration<br>2. Investor Application<br>3. Business Owner Registration<br>4. Business Owner Application<br>5. Upload Feature<br><br><i>Create/Modify mockups for Sprint 3<br>Demo with client 03/16/2017<br><br> |
+|<b>Sprint 3</b>|March 02 2017- March 16 2017|<i><u>Feature(s):</u></i><br><br>1. Investor- Add Funds<br>2. Business Owner- Apply Loans<br>3. Review Business Owner Application<br>4. Review Investor Application<br>5. Download Feature<br><br><i>Create mockups for Sprint 4<br>Demo with client 03/16/2017<br><br> |
+|<b>Sprint 4<b>|March 16 2017- March 30 2017|<i><u>Feature(s):</u></i><br><br>1. Investor- Browse Loans<br>2. Business Owner- My Loans<br>3. Loan Risk Classification<br><br><i>Create mockups for Sprint 5<br>Demo with client 03/30/2017<br><br> |
 
 
 
