@@ -200,8 +200,7 @@ The following are the acronyms used consistently throughout the entire term of t
 ### Key Personnel
 |   Leadership Roles         | Lead Name| Responsibilities|
 |------|-----|-----|
-|Scrum Master|Ravi Kant Singhania|<ul><li>Primary team lead</li><li>Reports to professor and project consultant</li>
-<li>Clears impediments during each sprint</li><li>Provides a progress update to the team at each meeting</li><li>Delivers a weekly status report to the professor and project consultant regarding issues and team’s delivery progress</li><li>Ensures the final system prototype matches client requirements</li></ul>|
+|Scrum Master|Ravi Kant Singhania|<ul><li>Primary team lead</li><li>Reports to professor and project consultant</li><li>Clears impediments during each sprint</li><li>Provides a progress update to the team at each meeting</li><li>Delivers a weekly status report to the professor and project consultant regarding issues and team’s delivery progress</li><li>Ensures the final system prototype matches client requirements</li></ul>|
 
 
 
