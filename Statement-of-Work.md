@@ -169,6 +169,26 @@ Anything not addressed in this SOW and the points discussed in the section ‘Ou
 ### Contract Type
 All work and deliverables for the project is pro-bono and therefore no payment is instantiated.<br><br>
 
+## Acronyms
+### Acronyms
+The following are the acronyms used consistently throughout the entire term of this project.<br>
+1. **SOW-** Statement of Work<br>
+2. **SME-** Small and Medium Sized Enterprises<br>
+3. **UID-** Unique Identification Number<br>
+4. **DEV-** Development<br>
+5. **QA-** Quality Assurance<br>
+6. **DBA-** Database Analysis<br>
+7. **UI-** User Interface<br>
+8. **FAT-** Final Acceptance Testing<br>
+9. **UAT-** User Acceptance Testing<br>
+10. **UNO-** University of Nebraska at Omaha<br><br>
+
+## Team Responsibilities 
+### Schedules and Timelines
+
+
+
+
 
 
 
