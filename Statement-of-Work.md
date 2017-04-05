@@ -193,6 +193,14 @@ The following are the acronyms used consistently throughout the entire term of t
 |<b>Sprint 2</b>|February 16 2017- March 02 2017|<i><u>Feature(s):</u></i><br><br>1. Investor Registration<br>2. Investor Application<br>3. Business Owner Registration<br>4. Business Owner Application<br>5. Upload Feature<br><br><i>Create/Modify mockups for Sprint 3<br>Demo with client 03/16/2017<br><br> |
 |<b>Sprint 3</b>|March 02 2017- March 16 2017|<i><u>Feature(s):</u></i><br><br>1. Investor- Add Funds<br>2. Business Owner- Apply Loans<br>3. Review Business Owner Application<br>4. Review Investor Application<br>5. Download Feature<br><br><i>Create mockups for Sprint 4<br>Demo with client 03/16/2017<br><br> |
 |<b>Sprint 4<b>|March 16 2017- March 30 2017|<i><u>Feature(s):</u></i><br><br>1. Investor- Browse Loans<br>2. Business Owner- My Loans<br>3. Loan Risk Classification<br><br><i>Create mockups for Sprint 5<br>Demo with client 03/30/2017<br><br> |
+|<b>Sprint 5<b>|March 30 2017- April 13 2017|<i><u>Feature(s):</u></i><br><br>1. Loan Repayment<br>2. Loan Disbursement<br>3. Account Balancing<br>4. Withdraw Funds<br><br><i>Create mockups for Sprint 6<br>Demo with client 04/13/2017<br><br> |
+|<b>Sprint 6<b>|April 13 2017- April 27 2017|<i><u>Feature(s):</u></i><br><br>1. Create user specific homepages<br>2. User profile management<br><br><i>Demo with client 04/27/2017<br><br>|
+|<b>Sprint 7<b>|April 27 2017- May 04 2017|<i>Shortened Sprint<br>Final Presentation<br><br>|
+
+### Key Personnel
+|   Leadership Roles         | Lead Name| Responsibilities|
+|------|-----|-----|
+|Scrum Master|Ravi Kant Singhania|<ul><li>Primary team lead</li><li>Reports to professor and project consultant</li></ul>|
 
 
 
