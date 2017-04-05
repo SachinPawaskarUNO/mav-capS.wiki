@@ -92,7 +92,28 @@ Investor will have the ability to add funds to his/her account<br>
 5. **WITHDRAW FUNDS**<br>
 Investor will have the ability to withdraw funds from his/her account by providing required bank details<br>
 6. **MY LOANS**<br>
-Investor will have the ability to view his/her funded loans<br>
+Investor will have the ability to view his/her funded loans<br><br>
+_NICE TO HAVE'S:_
+<br><br>The following functionalities have been considered as ‘Nice-To-Have’ by the Sepuluh Solutions team. The team would provide these functionalities if time and resources permit.<br>
+- Account Summary<br>
+- Account Activity<br>
+- Statements<br><br>
+
+<dl>
+<dd><u><i>BUSINESS OWNER</i></u><br></dd>
+</dl>
+
+1. **REGISTRATION**<br>
+Ability to register by filling the required details in the registration form<br>
+2. **BUSINESS OWNER APPLICATION**<br>
+Ability to apply and be approved for a business owner status by providing required details<br>
+3. **APPLY LOAN**<br>
+Business owner will have the ability to apply for a loan by providing the necessary details<br>
+4. **MY LOANS**<br>
+Business owner’s ability to view loans applied for<br>
+5. **LOAN PAYMENT**<br>
+Business owner’s ability to pay the required loan amount<br>
+
 
 ### Contract Type
 
