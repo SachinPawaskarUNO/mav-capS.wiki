@@ -112,7 +112,66 @@ Business owner will have the ability to apply for a loan by providing the necess
 4. **MY LOANS**<br>
 Business owner’s ability to view loans applied for<br>
 5. **LOAN PAYMENT**<br>
-Business owner’s ability to pay the required loan amount<br>
+Business owner’s ability to pay the required loan amount<br><br>
+_NICE TO HAVE'S:_
+<br><br>The following functionalities have been considered as ‘Nice-To-Have’ by the Sepuluh Solutions team. The team would provide these functionalities if time and resources permit.<br>
+- Account Summary<br>
+- Account Statement<br>
+- Account Activity<br><br>
+
+<dl>
+<dd><u><i>MANAGER</i></u><br></dd>
+</dl>
+
+1. **REVIEW BUSINESS APPLICATION**<br>
+Manager will have the ability to review and make decisions on business application<br>
+2. **REVIEW INVESTOR APPLICATION**<br>
+Manager will have the ability to review and make decisions on investor application<br>
+3. **LOAN RISK CLASSIFICATION**<br>
+Manager will have the ability to classify risks for loans<br>
+4. **REPAYMENT**<br>
+Manager will have the ability to view and verify a specific payment request<br>
+5. **DISBURSEMENT**<br>
+Manager will be able to disburse funds for loans and payment to the investors<br>
+6. **ACCOUNT BALANCING**<br>
+Manager will have the ability to view the summary of disbursed loans and investments<br><br>
+_NICE TO HAVE'S:_
+<br><br>The following functionalities have been considered as ‘Nice-To-Have’ by the Sepuluh Solutions team. The team would provide these functionalities if time and resources permit.<br>
+- Investment Activity<br>
+- Account Summary<br>
+- Withdraw Activity<br>
+- Loan Activity<br>
+- Loan Details<br><br>
+
+<dl>
+<dd><u><i>ADMINISTRATOR</i></u><br></dd>
+</dl>
+
+1. **ROLE CREATION**<br>
+The Admin will be responsible to create, read, update and delete managers<br><br>
+
+<i>III. <u>ASSUMPTIONS:</u></i><br>
+1.	If client does not provide static content for the application homepage and navigation tabs displayed on the dashboard, then the development team will not display any content in those pages<br>
+2.	Assumption of no less than one manager<br>
+3.	All bank related interactions are done manually by CapSphere Services<br>
+4.	Every time a transaction is made, a UID is automatically generated<br>
+5.	Every time a transaction is made, the manager has to verify it manually<br><br>
+
+<i>IV. <u>OUT OF SCOPE:</u></i><br>
+1. **The ‘Loan Quote’ form in the ‘Business Loans’ tab**<br>
+2. **Amazon Web Services Setup**<br>
+3. **Data Analytics and Reporting**<br>
+4. **Third party integration**<br>
+5. **Unsubscribing Newsletter**<br><br>
+
+Anything not addressed in this SOW and the points discussed in the section ‘Out of scope’ are out-of-scope and not included in these services.  Either party may submit a Change Request to the other party in accordance with the Agreement. 
+
+
+
+
+
+
+
 
 
 ### Contract Type
