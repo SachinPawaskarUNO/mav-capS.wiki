@@ -197,7 +197,7 @@ The following are the acronyms used consistently throughout the entire term of t
 |<b>Sprint 6<b>|April 13 2017- April 27 2017|<i><u>Feature(s):</u></i><br><br>1. Create user specific homepages<br>2. User profile management<br><br><i>Demo with client 04/27/2017<br><br>|
 |<b>Sprint 7<b>|April 27 2017- May 04 2017|<i>Shortened Sprint<br>Final Presentation<br><br>|
 
-### <br><br>Key Personnel
+### Key Personnel
 |   Leadership Roles         | Lead Name| Responsibilities|
 |------|-----|-----|
 |Scrum Master|Ravi Kant Singhania|<ul><li>Primary team lead</li><li>Reports to professor and project consultant</li><li>Clears impediments during each sprint</li><li>Provides a progress update to the team at each meeting</li><li>Delivers a weekly status report to the professor and project consultant regarding issues and team’s delivery progress</li><li>Ensures the final system prototype matches client requirements</li></ul>|
@@ -209,7 +209,7 @@ The following are the acronyms used consistently throughout the entire term of t
 |DBA Lead|Ravi Kant Singhania|<ul><li>Sets up and maintains the database environment</li><li>Ensures proper working of database by resolving all database related issues</li><li>Provides the team members with required database resources from time to time</li></ul>|
 |UI Lead|Samyuktha Subbammagari|<ul><li>Sets up the UI direction</li><li>Caters to the UI related requirements of the development team</li><li>Resolves UI related issues</li></ul>|
 
-### <br><br>Progress Meetings
+### Progress Meetings
 |Meeting Type|Meeting Day|Outcome|Frequency|
 |----|----|---|---|
 |Standup|Monday, Thursday, Saturday|<ul><li>Work completed</li><li>To-do work</li><li>Impediments</li></ul>|Weekly|
@@ -217,7 +217,7 @@ The following are the acronyms used consistently throughout the entire term of t
 |Client Demo|Thursday|<ul><li>Demonstrate current product</li><li>Receive client feedback</li><li>Make necessary adjustments in user stories</li></ul>|Bi-weekly|
 |Work Session|Monday, Saturday|<ul><li>Complete assigned work</li><li>Resolve impediments</li></ul>|Weekly|
 
-### <br><br>Responsibility and Accountability Matrix
+### Responsibility and Accountability Matrix
 |No.|Tasks|QA|TL|DL|PM|SM|CL|DBL|UIL|ROT|D.SP|M.JF|
 |---|-----|--|--|--|--|--|--|--|--|--|--|--|
 |1.|Client Communication|I|	C|	I|	I|	A|	R|	I|	I|	I|	I|	I|
