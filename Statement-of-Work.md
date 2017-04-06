@@ -17,15 +17,15 @@
 6. [[Facilities|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#facilities]]
    1. [[Development/Source Environment|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#developmentsource-environment]]	
    2. [[Testing/Production Environment|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#testingproduction-environment]]	
-7. Warranty and Maintenance
-8. Configuration Management
-9. Quality Management
-   1. Quality Procedures	
-   2. Completion and Acceptance Criteria	
-   3. Functionality Compliance	
-   4. Testing	
-   5. Final Acceptance Test (FAT)	
-   6. Error Processing During Acceptance Test	
+7. [[Warranty and Maintenance|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#warranty-and-maintenance]]
+8. [[Configuration Management|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#configuration-management]]
+9. [[Quality Management|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#quality-management]]
+   1. [[Quality Procedures|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#quality-procedures]]	
+   2. [[Completion and Acceptance Criteria|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#completion-and-acceptance-criteria]]	
+   3. [[Functionality Compliance|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#functionality-compliance]]	
+   4. [[Testing|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#testing]]	
+   5. [[Final Acceptance Test (FAT)|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#final-acceptance-test-fat]]	
+   6. [[Error Processing During Acceptance Test|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#error-processing-during-acceptance-test]]	
 10. Approvals
 11. Agreement
 
