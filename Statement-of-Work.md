@@ -6,13 +6,13 @@
    2. [[Order of Precedence|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#order-of-precedence]]
    3. [[Project Scope|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#project-scope]]
    4. [[Contract Type|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#contract-type]]
-3. Acronyms
-   1. Acronyms
-4. Team Responsibilities
-   1. Schedules and Timelines	
-   2. Key Personnel	
-   3. Progress Meetings	
-   4. Responsibility and Accountability Matrix	
+3. [[Acronyms|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#acronyms]]
+   1. [[Acronyms|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#acronyms-1]]
+4. [[Team Responsibilities|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#team-responsibilities]]
+   1. [[Schedules and Timelines|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#schedules-and-timelines]]	
+   2. [[Key Personnel|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#key-personnel]]
+   3. [[Progress Meetings|]]	
+   4. [[Responsibility and Accountability Matrix|]]	
 5. Client Responsibilities
 6. Facilities
    1. Development/Source Environment	
