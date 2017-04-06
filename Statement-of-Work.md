@@ -13,10 +13,10 @@
    2. [[Key Personnel|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#key-personnel]]
    3. [[Progress Meetings|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#progress-meetings]]	
    4. [[Responsibility and Accountability Matrix|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#responsibility-and-accountability-matrix]]	
-5. Client Responsibilities
-6. Facilities
-   1. Development/Source Environment	
-   2. Testing/Production Environment	
+5. [[Client Responsibilities|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#client-responsibilities]]
+6. [[Facilities|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#facilities]]
+   1. [[Development/Source Environment|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#developmentsource-environment]]	
+   2. [[Testing/Production Environment|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#testingproduction-environment]]	
 7. Warranty and Maintenance
 8. Configuration Management
 9. Quality Management
@@ -268,7 +268,7 @@ The following are the acronyms used consistently throughout the entire term of t
 6.	Ensuring that the relevant permissions are secured (planning etc.) in partnership with the professionals appointed to the project
 7.	Ensure availability to Client Liaison, and agree to schedule weekly meetings 
 8.	Provide detailed explanation on the current process if any
-9.	Provide feedback on status updates and application demonstrations
+9.	Provide feedback on status updates and application demonstrations<br><br>
 
 ## Facilities
 ### Development/Source Environment
