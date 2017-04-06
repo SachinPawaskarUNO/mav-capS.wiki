@@ -11,8 +11,8 @@
 4. [[Team Responsibilities|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#team-responsibilities]]
    1. [[Schedules and Timelines|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#schedules-and-timelines]]	
    2. [[Key Personnel|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#key-personnel]]
-   3. [[Progress Meetings|]]	
-   4. [[Responsibility and Accountability Matrix|]]	
+   3. [[Progress Meetings|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#progress-meetings]]	
+   4. [[Responsibility and Accountability Matrix|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#responsibility-and-accountability-matrix]]	
 5. Client Responsibilities
 6. Facilities
    1. Development/Source Environment	
