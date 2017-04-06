@@ -1,3 +1,3 @@
 - [Homepage](https://github.com/SachinPawaskarUNO/mav-capS/wiki)<br>
 - [Statement of Work](https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work)<br>
-- [Getting Started]
+- [Getting Started](https://github.com/SachinPawaskarUNO/mav-capS/wiki/Getting-Started)<br>
