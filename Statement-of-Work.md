@@ -197,7 +197,7 @@ The following are the acronyms used consistently throughout the entire term of t
 |<b>Sprint 6<b>|April 13 2017- April 27 2017|<i><u>Feature(s):</u></i><br><br>1. Create user specific homepages<br>2. User profile management<br><br><i>Demo with client 04/27/2017<br><br>|
 |<b>Sprint 7<b>|April 27 2017- May 04 2017|<i>Shortened Sprint<br>Final Presentation<br><br>|
 
-### Key Personnel
+### <br><br>Key Personnel
 |   Leadership Roles         | Lead Name| Responsibilities|
 |------|-----|-----|
 |Scrum Master|Ravi Kant Singhania|<ul><li>Primary team lead</li><li>Reports to professor and project consultant</li><li>Clears impediments during each sprint</li><li>Provides a progress update to the team at each meeting</li><li>Delivers a weekly status report to the professor and project consultant regarding issues and team’s delivery progress</li><li>Ensures the final system prototype matches client requirements</li></ul>|
@@ -208,6 +208,58 @@ The following are the acronyms used consistently throughout the entire term of t
 |Documentation Lead|Vandhana Mothinath|<ul><li>Responsible for delivery of documents that includes Statement of Work, User Manuals, Technical Manuals and Final Report on due dates listed</li><li>Works with team members to collect content and ensures final report has a single voice throughout</li><li>Delivers the User Manual, Technical Manual, and Final Report as three hard copies and in soft copy at the end of the semester</li><li>Delivers the final presentation deck that includes collection of content from team members and delivery of presentation deck drafts on due dates listed</li></ul>|
 |DBA Lead|Ravi Kant Singhania|<ul><li>Sets up and maintains the database environment</li><li>Ensures proper working of database by resolving all database related issues</li><li>Provides the team members with required database resources from time to time</li></ul>|
 |UI Lead|Samyuktha Subbammagari|<ul><li>Sets up the UI direction</li><li>Caters to the UI related requirements of the development team</li><li>Resolves UI related issues</li></ul>|
+
+### <br><br>Progress Meetings
+|Meeting Type|Meeting Day|Outcome|Frequency|
+|----|----|---|---|
+|Standup|Monday, Thursday, Saturday|<ul><li>Work completed</li><li>To-do work</li><li>Impediments</li></ul>|Weekly|
+|Sprint planning|Thursday|<ul><li>Plan upcoming sprint</li><li>Discuss action items</li><li>Prioritize tasks</li><li>Discuss impediments</li><li>Commit to sprint</li></ul>|Bi-weekly|
+|Client Demo|Thursday|<ul><li>Demonstrate current product</li><li>Receive client feedback</li><li>Make necessary adjustments in user stories</li></ul>|Bi-weekly|
+|Work Session|Monday, Saturday|<ul><li>Complete assigned work</li><li>Resolve impediments</li></ul>|Weekly|
+
+### <br><br>Responsibility and Accountability Matrix
+|No.|Tasks|QA|TL|DL|PM|SM|CL|DBL|UIL|ROT|D.SP|M.JF|
+|---|-----|--|--|--|--|--|--|--|--|--|--|--|
+|1.|Client Communication|I|	C|	I|	I|	A|	R|	I|	I|	I|	I|	I|
+|2.|Prioritize application functionalities|I|	C|	I|	I|	A|	R|	I|	I|	I|	I|	I|
+|3.|Develop, prioritize user stories|I|	C|	I|	A|	R|	C|	I|	I|	I|	I|	I|
+|4.|Approval of user stories|I	|C	|I|I|	A|	R|	I|	I|	I|	I|	I|
+|5.|Mockups and use cases|I|	R|	I|	I|	C|	A|	I|	I|	I|	I|	I|
+|6.|Development of user interface|I|	A|	I|	I|	C|	I|	C|	R|	I|	I|	I|
+|7.|Development and migration of databases|I|	A|	I|	I|	I|	I|	R|	I|	I|	I|	I|
+|8.|Development and execution of test cases|R/A/C|	C|	I|	I|	I|	I|	I|	I|	I|	I|	I|
+|9.|Development of user manuals (entirety)|R	|R|	A/R|	I|	I|	R|	R|	R|	R|	I|	I|
+|10.|Mitigation of risks|I|	I|	I|	C|	R/A/C|	I|	I|	I|	I|	I|	I|
+|11.|Develop and prioritize SOW|C|	C|	R	|C|	C|	A|	C|	C|	C|	I/C|	I/C|
+|12.|Documentation of final report|C|	C|	R|	A|	I|	A|	I|	I|	I|	I|	I|
+|13.|Project deadlines and deliverables|A/R|	A|	I|	I|	C|	I|	I|	I|	I|	I/C|	I/C|
+|14.|Ensure consistencies in SCRUM practices|I	|I|	I|	C|	R/A|	I|	I	|I|	I|I|	I|
+|15.|Functioning product/Application deliverable|A/R	|R/A|	R/I|	R/A	|R/A|	R/A|	R|	R	|R	|R|	R|
+
+####  <i>Matrix Legend</i><br>
+<table>
+<tr><td><b>R</b></td><td>Responsible Party</td></tr>
+<tr><td><b>A</b></td><td>Accountable Party</td></tr>
+<tr><td><b>C</b></td><td>Consulted Party</td></tr>
+<tr><td><b>I</b></td><td>Informed Party</td></tr>
+</table>
+
+#### <i>Key Personnel Legend</i><br>
+<table>
+<tr><td><b>QA</b></td><td>Quality Assurance Lead</td></tr>
+<tr><td><b>TL</b></td><td>Technical Lead</td></tr>
+<tr><td><b>DL</b></td><td>Documentation Lead</td></tr>
+<tr><td><b>PM</b></td><td>Project Manager</td></tr>
+<tr><td><b>SM</b></td><td>SCRUM Master</td></tr>
+<tr><td><b>CL</b></td><td>Client Liaison</td></tr>
+<tr><td><b>DBL</b></td><td>Database Lead</td></tr>
+<tr><td><b>UIL</b></td><td>User Interface Lead</td></tr>
+<tr><td><b>ROT</b></td><td>Rest of the Team</td></tr>
+<tr><td><b>D.SP</b></td><td>Dr. Sachin Pawaskar</td></tr>
+<tr><td><b>M.JF</b></td><td>Mr. Joseph Forsythe</td></tr>
+</table>
+
+
 
 
 
