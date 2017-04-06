@@ -17,10 +17,10 @@ _**4. 50 GB of local disk**_<br>
 
 <u>Open Source Tools and Technologies:</u>
 <dl><dt>1. <a href="http://www.wampserver.com/en/">WAMP for Windows</a></dt>
-<dd>- PHP 5.6</dd>
-<dd>- MySQL 5.7</dd>
-<dd>- PHPMyAdmin 4.6</dd>
-<dd>- Apache 2.4</dd>
+<dd><i>- PHP 5.6</i></dd>
+<dd><i>- MySQL 5.7</i></dd>
+<dd><i>- PHPMyAdmin 4.6</i></dd>
+<dd><i>- Apache 2.4</i></dd>
 </dl>
 
 _**2.[ MAMP for MAC](https://www.mamp.info/en/)**_<br>
@@ -37,6 +37,16 @@ _**[GitHub](https://github.com/)**_<br><br>
 _**1. [Atom](https://atom.io/)**_<br>
 _**2. [Sublime text](https://www.sublimetext.com/)**_<br>
 _**3. [PHP Storm](https://www.jetbrains.com/phpstorm/)**_<br><br>
+<u>Web browser:</u><br>
+_**1. [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html?brand=CHBD&gclid=CjwKCAjwzpfHBRA1EiwAdZPVKjjyt34XBuAI7IeiQK_H4Q50EtyYRymy5gVJZX11IUu6YEnznTqXShoC98IQAvD_BwE)**_<br>
+_**2. [Firefox](https://www.mozilla.org/en-US/firefox/new/?utm_source=google&utm_medium=paidsearch&utm_campaign=Brand-US-GGL-Exact&utm_term=firefox%20download&utm_content=A144_A203_A006296&gclid=Cj0KEQjwzpfHBRC1iIaL78Ol-eIBEiQAdZPVKkRvH5cExSrByf4zjzN5moK0rAmjCBbyjTgUHD0HVS0aAtfA8P8HAQ&gclsrc=aw.ds)**_<br>
+_**3. [Internet Explorer 11](https://www.microsoft.com/en-us/download/Internet-Explorer-11-for-Windows-7-details.aspx)**_<br>
+**_4. [Microsoft Edge](https://microsoft-edge.en.softonic.com/)_**<br><br>
+<u>Compatibility:</u><br>
+_**1. Mobile**_<br>
+_**2. Desktop**_<br><br>
+
+
 
 
 
