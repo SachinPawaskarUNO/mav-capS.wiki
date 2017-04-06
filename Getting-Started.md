@@ -1,7 +1,7 @@
 ## Contents
 1. [[Introduction|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Getting-Started#introduction]]
 2. [[System Requirements|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Getting-Started#system-requirements]]
-3. Setting Up the Development Environment
+3. [[Setting Up the Development Environment|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Getting-Started#setting-up-the-development-environment]]
 4. Setting Up the Testing Environment
 
 ## Introduction
