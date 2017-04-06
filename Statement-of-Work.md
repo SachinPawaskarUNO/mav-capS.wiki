@@ -294,6 +294,45 @@ The team will improve quality of project through implementation of testing proce
 7.	Ensure proper documentation of test cases and test results<br><br>
 **Tools:**   Selenium Web Driver, Selenium IDE, Mozilla FireFox Browser, Yodiz<br><br>
 
+## Warranty and Maintenance
+This project will be done and executed in phases. The application functionalities for that phase will be demonstrated to the client as specified in the project time line. Our primary focus as a team is to deliver a quality working application with all the requirements specified in the scope.<br><br>
+A warranty period of six months would be provided by the team. Any failures in the functionalities will be addressed by the team during these six months. This warranty does not extend to unauthorized modification of the deliverable or code.<br><br>
+As part of skills transfer, User Guide would be provided to the client at the end of the project. It will contain descriptive and comprehensive documentation of the system. This will help to educate the client about the system and can also be used for future reference. <br><br>
+
+## Configuration Management
+* The collaboration of development code at different stages of the project are managed by using GIT repository. This repository promotes contributions from within the team
+* The team will be using Laravel framework to maintain the code readability and PHPStorm as an editor for code analysis and error prevention
+* Heroku will be used as a hosting platform for development and testing process
+* Sepuluh Solutions will use Yodiz project management tool as a SCRUM management task board to facilitate and monitor team interaction, progress and status
+* Technical Lead will be responsible to manage the development code changes and update the Git Repository to have consistency in the build
+* The testing team will use Selenium test environment for test automation to validate the code and ensure an error free application
+* Defect tracking will be done by Testers as well as developers through test inputs and will be resolved based on complexity and priority of the bug
+* The project will follow Agile SCRUM methodology
+
+## Quality Management
+The quality management will derive the important activities and tasks required to reach the expected level of quality from project end-to-end delivery. This includes determination of quality procedures and quality strategies, creating and implementing quality plan and quality assurance. The quality management will ensure to have high standards which will certainly achieve the customer satisfaction.<br><br>
+### Quality Procedures
+1. **Quality Assurance:** The Testing Team will focus on the process, where correct steps are put in place to ensure they are done in correct way which will eventually give assurance that the product built is right. Team will also focus on the corrections and process improvements of the product by providing inputs in the form of test metrics.<br>
+2. **Quality Control:** Team will focus on product by checking the actual results at every stage and make sure they are as expected. The correct controls are put in place to ensure right product is build.<br><br>
+###  Completion and Acceptance Criteria
+The code developed by each developer is collated and reviewed by the technical lead and once agreed it will be sent to testing team for testing the build. The testing team will first ensure the application is stable and ready to test, and then testing team will test each module functionality of the application and look for any defects in the application functionality. The defects found are reported in a timely manner to the development team. The development team will work on the issues reported by the testing team and will make code changes to fix the issues. After, fixing the defects the application is again sent to testing team for approval. Testing team will retest the application and perform regression to ensure there is no deviation in the functionality because of the change in code. The module which passes all the test cases will be approved to deploy in the production environment.<br><br>
+### Functionality Compliance
+Team will make sure the application developed will adhere to quality norms and standards and the application will meet all the requirements. “Team will provide maintenance support for six months from the date of product delivered for any issues in the application and provide user guidance.<br><br>
+### Testing
+The following are the testing types used to test the application developed:<br>
+1.	<b>Unit Testing:</b> It refers to white box testing, which is testing a piece of code in the development environment to ensure all the units of code are working independently as per requirement.
+2.	<b>Sanity Testing:</b> Sanity testing is performed to check each functionality of the application and ensure they are working as expected.
+3.	<b>Integration Testing:</b> Integration testing is performed to check all the modules are working fine together without any functionality deviations up on integration of each module.
+4.	<b>System Testing:</b> System testing is performed to test the system together with all modules integrated and ensure all the functions are working as per designed specifications.
+5.	<b>Regression Testing:</b> Regression Testing is performed to test the application after code fix for any issues which may cause to the existing functionality because of the changes in the code.
+6.	<b>Negative Testing:</b> Negative Testing is performed to test the application with incorrect inputs and see the application has the capability of error handling. This will also improve the quality of the product.<br><br>
+### Final Acceptance Test (FAT)
+Final Acceptance Test is performed in the presence of client which will walk through the entire application and check the application is working as per requirement based on all possible inputs. If any issues are found during this phase those are considered as high priority by the developed team and issues should be fixed immediately to make application available for retesting and regression. After passing the acceptance test the system will be ready for deployment and QA will provide signoff to the client.<br><br>
+### Error Processing During Acceptance Test
+Error processing is performed during User acceptance testing(UAT) which will test the system with incorrect or unexpected inputs to check the stability of the system and as well as for errors or exceptions. The issues are noted prior to the testing of each user story. Client will decide whether to approve the user story or not based on the complexity of the issue identified.<br><br>
+
+
+
 
 
 
