@@ -8,8 +8,14 @@
 This manual prepared by Sepuluh Solutions for CapSphere Services gives a detailed perspective of the technical specifications that were involved in building the web application for CapSphere’s micro financing platform. This manual provides information on specifications for setting up the development environment, specifications for setting up the testing environment, preferred tools and required configurations.<br><br>
 
 ## System Requirements
-This section explains both the hardware and software requirements that are essential for the seamless functioning of the web application<br><br>
-Open Source Tools and Technologies:
+This section explains both the hardware and software requirements that are essential for the seamless function of the web application<br><br>
+<u>Operating System:</u><br><br>
+**_1. Windows/MAC_**<br>
+**_2. 64-bit OS, x86/x64 based processor_**<br>
+**_3. 6 GB of installed memory_**<br>
+_**4. 50 GB of local disk**_<br>
+
+<u>Open Source Tools and Technologies:</u>
 <dl><dt>1. WAMP for Windows</dt>
 <dd>- PHP 5.6</dd>
 <dd>- MySQL 5.7</dd>
@@ -21,10 +27,8 @@ _**2. MAMP for MAC**_<br>
 _**3. Heroku cloud application hosting platform**_<br>
 _**4. PostgreSQL: Add-on for Heroku**_<br>
 _**5. Git Bash**_<br><br>
-Operating System:<br><br>
-**_1. Windows/MAC_**<br>
-**_2. 64-bit OS, x86/x64 based processor_**<br>
-**_3. 6 GB of installed memory_**<br>
-_**4. 50 GB of local disk**_<br>
+
+
+
 
 
