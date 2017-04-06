@@ -331,6 +331,36 @@ Final Acceptance Test is performed in the presence of client which will walk thr
 ### Error Processing During Acceptance Test
 Error processing is performed during User acceptance testing(UAT) which will test the system with incorrect or unexpected inputs to check the stability of the system and as well as for errors or exceptions. The issues are noted prior to the testing of each user story. Client will decide whether to approve the user story or not based on the complexity of the issue identified.<br><br>
 
+## Approvals
+IN WITNESS, WHEREOF, the parties have executed this Statement of Work on the date or dates indicated below to be effective in accordance with this SOW.<br><br>
+**For Client: CapSphere Services**<br>
+<i>Freddy Chew</i><br>
+<i>CTO</i><br>
+<i>Date: February 02 2017</i><br><br>
+**For Vendor: Sepuluh Solutions**<br>
+<i>Lakshmi Arun Vijapurapu</i><br>
+<i>Client Liaison</i><br>
+<i>Date: February 02 2017</i><br><br>
+
+## Agreement
+1.	This contract establishes agreed-upon rules and guidelines for completing a quality product as the project deliverable by May 4th, 2017 by:<br>
+1.1	Ravi Kant Singhania- rsinghania@unomaha.edu<br> 
+1.2	Anindita Roy Burman- aburman@unomaha.edu<br>
+1.3	Parveen Tariyal- ptariyal@unomaha.edu<br>
+1.4	Garima Pandey- gpandey@unomaha.edu<br>
+1.5	Samyuktha Subbammagari- ssubbammagari@unomaha.edu<br>
+1.6	Naresh Kuresham- nkuresham@unomaha.edu<br>
+1.7	Naresh Pasupuleti- npasupuleti@unomaha.edu<br>
+1.8	Gaurab Sanjel- gsanjel@unomaha.edu<br>
+1.9	Lakshmi Narayana Phani Arun Vijapurapu- lvijapurapu@unomaha.edu<br>
+1.10    Vandhana Mothinath- vmothinath@unomaha.edu <br>
+2.	Conduct: The team will abide by the code of conduct followed and failure to do so will be deemed as unsatisfactory
+3.	Changes in the SOW will only be made under collective consensus of the team and client
+4.	The team will not be held responsible for loss of data after the final deliverable is agreed upon and received in whole by the client
+5.	The team will be available to the client upon request and vice versa
+6.	This project is part of UNO’s Spring 2017 Capstone course requirements and the team will concede and abide by the course’s rules and regulations
+
+
 
 
 
