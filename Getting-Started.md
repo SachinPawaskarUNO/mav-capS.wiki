@@ -16,17 +16,17 @@ This section explains both the hardware and software requirements that are essen
 _**4. 50 GB of local disk**_<br>
 
 <u>Open Source Tools and Technologies:</u>
-<dl><dt>1. WAMP for Windows</dt>
+<dl><dt>1. <a href="http://www.wampserver.com/en/">WAMP for Windows</a></dt>
 <dd>- PHP 5.6</dd>
 <dd>- MySQL 5.7</dd>
 <dd>- PHPMyAdmin 4.6</dd>
 <dd>- Apache 2.4</dd>
 </dl>
 
-_**2. MAMP for MAC**_<br>
-_**3. Heroku cloud application hosting platform**_<br>
-_**4. PostgreSQL: Add-on for Heroku**_<br>
-_**5. Git Bash**_<br><br>
+_**2.[ MAMP for MAC](https://www.mamp.info/en/)**_<br>
+_**3. [Heroku cloud application hosting platform](https://www.heroku.com/)**_<br>
+_**4. [PostgreSQL: Add-on for Heroku](https://www.heroku.com/postgres)**_<br>
+_**5. [Git Bash](https://git-scm.com/downloads)**_<br><br>
 
 
 
