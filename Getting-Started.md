@@ -27,6 +27,18 @@ _**2.[ MAMP for MAC](https://www.mamp.info/en/)**_<br>
 _**3. [Heroku cloud application hosting platform](https://www.heroku.com/)**_<br>
 _**4. [PostgreSQL: Add-on for Heroku](https://www.heroku.com/postgres)**_<br>
 _**5. [Git Bash](https://git-scm.com/downloads)**_<br><br>
+<u>Dependency Manager:</u><br>
+_**[Composer](https://getcomposer.org/)**_<br><br>
+<u>MVC Framework:</u><br>
+_**[LARAVEL 5.4](https://laravel.com/)**_<br><br>
+<u>Source code Management tool:</u><br>
+_**[GitHub](https://github.com/)**_<br><br>
+<u>Editors:</u><br>
+_**1. [Atom](https://atom.io/)**_<br>
+_**2. [Sublime text](https://www.sublimetext.com/)**_<br>
+_**3. [PHP Storm](https://www.jetbrains.com/phpstorm/)**_<br><br>
+
+
 
 
 
