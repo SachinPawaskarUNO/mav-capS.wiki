@@ -257,7 +257,48 @@ The following are the acronyms used consistently throughout the entire term of t
 <tr><td><b>ROT</b></td><td>Rest of the Team</td></tr>
 <tr><td><b>D.SP</b></td><td>Dr. Sachin Pawaskar</td></tr>
 <tr><td><b>M.JF</b></td><td>Mr. Joseph Forsythe</td></tr>
-</table>
+</table><br><br>
+
+## Client Responsibilities
+1.	Provide clarification, details and other relevant information on requested topics when needed during the term of project development
+2.	Clearly notify expectations with respect to testing and review
+3.	Ensure specification of timeframe that feedback would be provided in 
+4.	Clearly define technical specifications and requirements
+5.	Ensuring the needs of users/customers are met
+6.	Ensuring that the relevant permissions are secured (planning etc.) in partnership with the professionals appointed to the project
+7.	Ensure availability to Client Liaison, and agree to schedule weekly meetings 
+8.	Provide detailed explanation on the current process if any
+9.	Provide feedback on status updates and application demonstrations
+
+## Facilities
+### Development/Source Environment
+The Development Environment will consist of the following tools and framework:
+1. **MVC Framework:** Laravel 5
+2.	**Version controller & Source code Management tool:** Github
+3.	**Hosting Platform:** Heroku- Used as a hosting platform
+4.	**Database:** MySQL and Postgres
+5.	**Document Repository:** Google Drive
+6.	**Methodology:** Agile SCRUM
+7.	**Task Management and Issue Tracker:** Yodiz
+8.	**Local Server:** Wamp3.0 (comprises of Apache, PHP, and the MySQL database)<br><br>
+The Development team will be responsible for code maintenance, consistency and completion of unit testing. Developed code will be tested during each sprint by the Testing team using the Selenium automated testing suite. In each sprint the team will deliver the functionality as outlined in the user stories for that particular sprint.<br>
+
+### Testing/Production Environment
+The team will improve quality of project through implementation of testing processes and tools. This list includes:  
+1.	Set up the test environment
+2.	Develop a test plan
+3.	Execute and control test cases
+4.	Identify and document bugs
+5.	Communicate bugs to the development team and provide feedback  
+6.	Ensure quality and standards are met
+7.	Ensure proper documentation of test cases and test results<br><br>
+**Tools:**   Selenium Web Driver, Selenium IDE, Mozilla FireFox Browser, Yodiz<br><br>
+
+
+
+
+
+
 
 
 
