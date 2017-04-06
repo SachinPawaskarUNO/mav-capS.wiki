@@ -26,8 +26,8 @@
    4. [[Testing|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#testing]]	
    5. [[Final Acceptance Test (FAT)|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#final-acceptance-test-fat]]	
    6. [[Error Processing During Acceptance Test|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#error-processing-during-acceptance-test]]	
-10. Approvals
-11. Agreement
+10. [[Approvals|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#approvals]]
+11. [[Agreement|https://github.com/SachinPawaskarUNO/mav-capS/wiki/Statement-of-Work#agreement]]
 
 ## Cover Page
 <p align="center">
