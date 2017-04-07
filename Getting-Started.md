@@ -47,6 +47,22 @@ _**1. Mobile**_<br>
 _**2. Desktop**_<br><br>
 
 ## Setting Up the Development Environment
+1. **Forking repository on GitHub:**<br>
+Github is the primary repository for our source code. It is relatively efficient to update, pull and push from different environments through Git. We have subdivided the development process into two branches: ‘MyWorkInProgress’ and ‘Master’<br><br>
+The user can access the repository from the link https://github.com/SachinPawaskarUNO/mav-capS  <br<br>
+The development process is subdivided into two branches:
+* _MyWorkInProgress-_ This is the working branch and will have the operative, ongoing development code
+* _Master-_  This is the branch that will have the finalized version of the code that will be pushed onto the Heroku staging platform automatically
+
+<p align="center">
+<img src="https://github.com/SachinPawaskarUNO/mav-capS/blob/MyWorkInProgress/public/images/documentation/github.PNG" alt="github" height="" width="">
+</p>
+
+
+
+
+
+
 
 
 
