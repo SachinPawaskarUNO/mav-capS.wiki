@@ -60,7 +60,7 @@ The development process is subdivided into two branches:
 
 2. **Managing the editor:**<br>
 Our team has established PHP Storm as our standard Integrated Development Environment (IDE). This IDE provides a better repository integration with Git hub. PHP Storm is beneficial in terms of code refactoring, break point debugging and integration with Github for dynamic collaboration of the development code. <br><br>
-The user can download this editor by accessing the following link https://www.jetbrains.com/phpstorm/<br><br>
+The user can download this editor by accessing the following link https://www.jetbrains.com/phpstorm/ <br><br>
 
 
 
