@@ -49,7 +49,7 @@ _**2. Desktop**_<br><br>
 ## Setting Up the Development Environment
 1. **Forking repository on GitHub:**<br>
 Github is the primary repository for our source code. It is relatively efficient to update, pull and push from different environments through Git. We have subdivided the development process into two branches: ‘MyWorkInProgress’ and ‘Master’<br><br>
-The user can access the repository from the link https://github.com/SachinPawaskarUNO/mav-capS  <br<br>
+The user can access the repository from the link https://github.com/SachinPawaskarUNO/mav-capS  <br><br>
 The development process is subdivided into two branches:
 * _MyWorkInProgress-_ This is the working branch and will have the operative, ongoing development code
 * _Master-_  This is the branch that will have the finalized version of the code that will be pushed onto the Heroku staging platform automatically
@@ -57,6 +57,14 @@ The development process is subdivided into two branches:
 <p align="center">
 <img src="https://github.com/SachinPawaskarUNO/mav-capS/blob/MyWorkInProgress/public/images/documentation/github.PNG" alt="github" height="" width="">
 </p>
+
+2. **Managing the editor:**<br>
+Our team has established PHP Storm as our standard Integrated Development Environment (IDE). This IDE provides a better repository integration with Git hub. PHP Storm is beneficial in terms of code refactoring, break point debugging and integration with Github for dynamic collaboration of the development code. <br><br>
+The user can download this editor by accessing the following link https://www.jetbrains.com/phpstorm/<br><br>
+
+
+
+
 
 
 
